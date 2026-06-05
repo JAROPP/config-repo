@@ -1,0 +1,11 @@
+info:
+  app:
+    version: V2.0.0
+    name: ConfigDemo
+    description: This is from Git Repository
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: refresh,health,info
